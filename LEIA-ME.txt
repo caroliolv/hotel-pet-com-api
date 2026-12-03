@@ -1,0 +1,1 @@
+Projeto Hotel Pet - API FastAPI\n\nEntre na pasta backend e siga as instruções do README.md.\n
